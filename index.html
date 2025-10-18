@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Daftar Kegiatan Harian</title>
+    <link rel="stylesheet" href="todo.css" />
+  </head>
+  <body>
+    <h1 id="judul">Daftar Kegiatan Harian</h1>
+
+    <div class="center-wrap">
+      <form id="itemForm" method="post" class="card" novalidate>
+        <label for="itemInput">Tambah Kegiatan</label>
+        <input
+          type="text"
+          id="itemInput"
+          autocomplete="off"
+          placeholder="Tulis kegiatan..."
+        />
+        <span id="errorMessage" aria-live="polite"></span>
+        <button type="submit" id="tambahBtn">Tambah</button>
+      </form>
+
+      <ul id="daftar" class="card list"></ul>
+    </div>
+
+    <script src="todo.js"></script>
+  </body>
+</html>
